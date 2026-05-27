@@ -1,0 +1,17 @@
+[user]
+        name = Bakatkin
+        email = bakatkin@gmail.com
+[core]
+        editor = code --wait
+        longpaths = true
+[color]
+        ui = auto
+[http]
+        sslbackend = schannel
+[init]
+        defaultBranch = main
+[alias]
+        st = status
+        last = log -1 HEAD --stat
+        undo = reset HEAD~1 --mixed
+        lg = log --oneline --graph --all --decorate
